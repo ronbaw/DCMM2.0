@@ -1,0 +1,4 @@
+interface:
+  display_name: "DCMM 证据评估"
+  short_description: "按 GB/T 36073—2025 审查 DCMM 证据、评分并生成评估报告"
+  default_prompt: "使用 $dcmm-evidence-assessment 对企业数据治理证据材料进行合规性审查、打分与 Gap 分析，并生成结构化评估报告。"

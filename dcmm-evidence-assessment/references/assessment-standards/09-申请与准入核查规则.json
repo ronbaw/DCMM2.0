@@ -1,0 +1,2233 @@
+{
+  "source": {
+    "filename": "DCMM评估审核要点（2026年版）0706.docx",
+    "sha256": "644e0010608a181c9123516bcad0341446045350d9b58420402462d30525636a",
+    "extraction": "本轮审查直接提取的正文与表格；原路径交付复查时已不可用，另经项目内11页审核PDF核对申请条件"
+  },
+  "role_labels": {
+    "owner": "数据拥有方（甲方）",
+    "provider": "信息技术服务方（乙方）"
+  },
+  "basic_thresholds": {
+    "owner": {
+      "years": [
+        1,
+        1,
+        3,
+        4,
+        5
+      ],
+      "revenue": [
+        300,
+        500,
+        3000,
+        40000,
+        200000
+      ],
+      "employees": [
+        30,
+        50,
+        100,
+        1000,
+        5000
+      ],
+      "data_staff": [
+        1,
+        2,
+        3,
+        15,
+        30
+      ],
+      "volume": [
+        80,
+        100,
+        100,
+        1,
+        5
+      ],
+      "volume_unit": [
+        "GB",
+        "GB",
+        "TB",
+        "PB",
+        "PB"
+      ]
+    },
+    "provider": {
+      "years": [
+        1,
+        1,
+        2,
+        3,
+        5
+      ],
+      "revenue": [
+        100,
+        500,
+        1000,
+        10000,
+        50000
+      ],
+      "employees": [
+        20,
+        50,
+        100,
+        1000,
+        5000
+      ],
+      "data_staff": [
+        1,
+        2,
+        5,
+        25,
+        50
+      ],
+      "contracts": [
+        2,
+        3,
+        5,
+        10,
+        20
+      ],
+      "contract_total": [
+        100,
+        150,
+        500,
+        1500,
+        3000
+      ],
+      "contract_single": [
+        30,
+        50,
+        60,
+        70,
+        100
+      ]
+    }
+  },
+  "levels": {
+    "owner": {
+      "1": [
+        {
+          "id": "application.legal",
+          "category": "申请资格",
+          "requirement": "具备独立法人资格，或属于法人下属独立开展数据管理的分支机构",
+          "source": "P006",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.risk",
+          "category": "申请资格",
+          "requirement": "经营状况良好，无重大经营风险",
+          "source": "P007",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.credit",
+          "category": "申请资格",
+          "requirement": "近三年无违法违规、失信记录及重大安全责任事故；不足三年按实际成立年限追溯",
+          "source": "P008",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.years",
+          "category": "申请基本要求",
+          "requirement": "成立时间≥1年",
+          "source": "T01 R002",
+          "kind": "minimum",
+          "minimum": "1",
+          "unit": "年",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.revenue",
+          "category": "申请基本要求",
+          "requirement": "上年度营业收入≥300万元",
+          "source": "T01 R003",
+          "kind": "minimum",
+          "minimum": "300",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.employees",
+          "category": "申请基本要求",
+          "requirement": "在职员工数≥30人",
+          "source": "T01 R004",
+          "kind": "minimum",
+          "minimum": "30",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "basic.data_staff",
+          "category": "申请基本要求",
+          "requirement": "数据管理兼职人员数≥1人",
+          "source": "T01 R005",
+          "kind": "minimum",
+          "minimum": "1",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "application.staff_definition",
+          "category": "申请资格",
+          "requirement": "核验计入兼职人员的申请单位身份及岗位对应；P010专职定义不额外套用于兼职人员",
+          "source": "T01 R005",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.operation_months",
+          "category": "申请基本要求",
+          "requirement": "依据国标建立的数据管理能力有效运行时间≥6个月",
+          "source": "P011",
+          "kind": "minimum",
+          "minimum": "6",
+          "unit": "个月",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "application.branch_authorisation",
+          "category": "申请资格",
+          "requirement": "非独立法人申请时，取得上级独立法人单位授权，并提供满足申请条件的证明；独立法人可说明不适用",
+          "source": "P014",
+          "kind": "manual",
+          "conditional": true
+        },
+        {
+          "id": "application.evidence_scope",
+          "category": "证据范围",
+          "requirement": "以申请单位自身材料为主；授权下属公司开展数据管理的须有授权证明；初评以近三年证据为主，再评以取得等级证书后证据为主",
+          "source": "P015",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.documents",
+          "category": "申请材料",
+          "requirement": "按对应角色和等级核验附件申请材料：近三年第三方财务审计报告（总利润不为负）、信用查询当月、连续三个月社保、岗位及清单、自评等适用材料、签章与时效；有则提供的加分材料不作为强制申请条件",
+          "source": "T08",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.volume",
+          "category": "申请基本要求",
+          "requirement": "数据量≥80GB",
+          "source": "T01 R006",
+          "kind": "minimum",
+          "minimum": "80",
+          "unit": "GB",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "admission.l1.condition.1",
+          "category": "等级准入条件",
+          "requirement": "各项目建设分别开展数据管理和应用工作",
+          "source": "T04 R002 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l1.requirement.2",
+          "category": "等级准入要求",
+          "requirement": "提供至少2个x项目的材料作为证据，内容覆盖至少2个能力域",
+          "source": "T04 R002 C3",
+          "kind": "manual",
+          "conditional": false
+        }
+      ],
+      "2": [
+        {
+          "id": "application.legal",
+          "category": "申请资格",
+          "requirement": "具备独立法人资格，或属于法人下属独立开展数据管理的分支机构",
+          "source": "P006",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.risk",
+          "category": "申请资格",
+          "requirement": "经营状况良好，无重大经营风险",
+          "source": "P007",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.credit",
+          "category": "申请资格",
+          "requirement": "近三年无违法违规、失信记录及重大安全责任事故；不足三年按实际成立年限追溯",
+          "source": "P008",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.years",
+          "category": "申请基本要求",
+          "requirement": "成立时间≥1年",
+          "source": "T01 R002",
+          "kind": "minimum",
+          "minimum": "1",
+          "unit": "年",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.revenue",
+          "category": "申请基本要求",
+          "requirement": "上年度营业收入≥500万元",
+          "source": "T01 R003",
+          "kind": "minimum",
+          "minimum": "500",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.employees",
+          "category": "申请基本要求",
+          "requirement": "在职员工数≥50人",
+          "source": "T01 R004",
+          "kind": "minimum",
+          "minimum": "50",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "basic.data_staff",
+          "category": "申请基本要求",
+          "requirement": "数据管理兼职人员数≥2人",
+          "source": "T01 R005",
+          "kind": "minimum",
+          "minimum": "2",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "application.staff_definition",
+          "category": "申请资格",
+          "requirement": "核验计入兼职人员的申请单位身份及岗位对应；P010专职定义不额外套用于兼职人员",
+          "source": "T01 R005",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.operation_months",
+          "category": "申请基本要求",
+          "requirement": "依据国标建立的数据管理能力有效运行时间≥6个月",
+          "source": "P011",
+          "kind": "minimum",
+          "minimum": "6",
+          "unit": "个月",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "application.branch_authorisation",
+          "category": "申请资格",
+          "requirement": "非独立法人申请时，取得上级独立法人单位授权，并提供满足申请条件的证明；独立法人可说明不适用",
+          "source": "P014",
+          "kind": "manual",
+          "conditional": true
+        },
+        {
+          "id": "application.evidence_scope",
+          "category": "证据范围",
+          "requirement": "以申请单位自身材料为主；授权下属公司开展数据管理的须有授权证明；初评以近三年证据为主，再评以取得等级证书后证据为主",
+          "source": "P015",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.documents",
+          "category": "申请材料",
+          "requirement": "按对应角色和等级核验附件申请材料：近三年第三方财务审计报告（总利润不为负）、信用查询当月、连续三个月社保、岗位及清单、自评等适用材料、签章与时效；有则提供的加分材料不作为强制申请条件",
+          "source": "T08",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.volume",
+          "category": "申请基本要求",
+          "requirement": "数据量≥100GB",
+          "source": "T01 R006",
+          "kind": "minimum",
+          "minimum": "100",
+          "unit": "GB",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "admission.l2.condition.1",
+          "category": "等级准入条件",
+          "requirement": "在业务部门层面制定数据管理制度，设置数据管理岗位，落实数据管理责任",
+          "source": "T04 R003 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l2.condition.2",
+          "category": "等级准入条件",
+          "requirement": "开展局部的数据集成工作，整合各业务系统的数据，明确数据流转规则",
+          "source": "T04 R003 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l2.condition.3",
+          "category": "等级准入条件",
+          "requirement": "对统计分析和监管报送等核心数据开展数据质量、数据标准和数据安全管理",
+          "source": "T04 R003 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l2.requirement.2",
+          "category": "等级准入要求",
+          "requirement": "数据管理制度至少覆盖4个能力域，提供制度原文、正式发布通知及制度运行证据",
+          "source": "T04 R003 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l2.requirement.3",
+          "category": "等级准入要求",
+          "requirement": "至少具有1个数据管理岗位，提供岗位说明书及人员名单",
+          "source": "T04 R003 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l2.requirement.4",
+          "category": "等级准入要求",
+          "requirement": "至少具有2项数据管理工具，覆盖2个能力域，提供软件著作权证书或采购合同",
+          "source": "T04 R003 C3",
+          "kind": "manual",
+          "conditional": false
+        }
+      ],
+      "3": [
+        {
+          "id": "application.legal",
+          "category": "申请资格",
+          "requirement": "具备独立法人资格，或属于法人下属独立开展数据管理的分支机构",
+          "source": "P006",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.risk",
+          "category": "申请资格",
+          "requirement": "经营状况良好，无重大经营风险",
+          "source": "P007",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.credit",
+          "category": "申请资格",
+          "requirement": "近三年无违法违规、失信记录及重大安全责任事故；不足三年按实际成立年限追溯",
+          "source": "P008",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.years",
+          "category": "申请基本要求",
+          "requirement": "成立时间≥3年",
+          "source": "T01 R002",
+          "kind": "minimum",
+          "minimum": "3",
+          "unit": "年",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.revenue",
+          "category": "申请基本要求",
+          "requirement": "上年度营业收入≥3000万元",
+          "source": "T01 R003",
+          "kind": "minimum",
+          "minimum": "3000",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.employees",
+          "category": "申请基本要求",
+          "requirement": "在职员工数≥100人",
+          "source": "T01 R004",
+          "kind": "minimum",
+          "minimum": "100",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "basic.data_staff",
+          "category": "申请基本要求",
+          "requirement": "数据管理专职人员数≥3人",
+          "source": "T01 R005",
+          "kind": "minimum",
+          "minimum": "3",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "application.staff_definition",
+          "category": "申请资格",
+          "requirement": "核验计入的数据管理人员与申请单位的正式劳动合同及岗位职责；职责应明确覆盖数据管理相关工作",
+          "source": "P010",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.operation_months",
+          "category": "申请基本要求",
+          "requirement": "依据国标建立的数据管理能力有效运行时间≥6个月",
+          "source": "P011",
+          "kind": "minimum",
+          "minimum": "6",
+          "unit": "个月",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "application.branch_authorisation",
+          "category": "申请资格",
+          "requirement": "非独立法人申请时，取得上级独立法人单位授权，并提供满足申请条件的证明；独立法人可说明不适用",
+          "source": "P014",
+          "kind": "manual",
+          "conditional": true
+        },
+        {
+          "id": "application.evidence_scope",
+          "category": "证据范围",
+          "requirement": "以申请单位自身材料为主；授权下属公司开展数据管理的须有授权证明；初评以近三年证据为主，再评以取得等级证书后证据为主",
+          "source": "P015",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.documents",
+          "category": "申请材料",
+          "requirement": "按对应角色和等级核验附件申请材料：近三年第三方财务审计报告（总利润不为负）、信用查询当月、连续三个月社保、岗位及清单、自评等适用材料、签章与时效；有则提供的加分材料不作为强制申请条件",
+          "source": "T08",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.volume",
+          "category": "申请基本要求",
+          "requirement": "数据量≥100TB",
+          "source": "T01 R006",
+          "kind": "minimum",
+          "minimum": "100",
+          "unit": "TB",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.1",
+          "category": "等级准入条件",
+          "requirement": "制定并发布组织级数据战略，符合组织业务战略、经营管理和外部监管需求",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.2",
+          "category": "等级准入条件",
+          "requirement": "建立全面的数据管理制度体系，规范各部门的数据管理活动",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.3",
+          "category": "等级准入条件",
+          "requirement": "建立组织级数据管理部门，统筹数据管理与应用",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.4",
+          "category": "等级准入条件",
+          "requirement": "建立组织级数据应用团队，支撑日常决策和业务开展",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.5",
+          "category": "等级准入条件",
+          "requirement": "在组织层面开展数据资产、数据标准、数据质量和数据安全等管理活动",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.6",
+          "category": "等级准入条件",
+          "requirement": "建立组织级数据目录，支撑数据架构、数据资产等管理活动",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.7",
+          "category": "等级准入条件",
+          "requirement": "建立组织级数据应用流通管理机制，探索数据流通应用",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.8",
+          "category": "等级准入条件",
+          "requirement": "培育数据文化，提升全员数据素养",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.requirement.2",
+          "category": "等级准入要求",
+          "requirement": "数据战略文件需独立成文、结构完整，包括差距分析、需求范围、愿景陈述、能力体系框架、关键举措、路线规划、资源保障等方面的内容；由组织的最高权力机构发布。",
+          "source": "T04 R004 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.requirement.3",
+          "category": "等级准入要求",
+          "requirement": "数据管理制度覆盖所有能力域，数据政策文件正式发布，提供制度原文、正式发布及制度运行证据。除制度外的企业标准、技术规范亦需提供原文、发布及运行证据。",
+          "source": "T04 R004 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.requirement.4",
+          "category": "等级准入要求",
+          "requirement": "数据管理部门由组织实体部门承担，且部门职能明确包含数据管理工作",
+          "source": "T04 R004 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.requirement.5",
+          "category": "等级准入要求",
+          "requirement": "具有数据管理和数据应用专职岗位，提供岗位说明书及人员名单",
+          "source": "T04 R004 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.requirement.6",
+          "category": "等级准入要求",
+          "requirement": "数据标准、数据质量、数据安全、数据应用流通管理活动具有软件工具或系统支撑，提供软件著作权证书或采购合同",
+          "source": "T04 R004 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.requirement.7",
+          "category": "等级准入要求",
+          "requirement": "数据目录需以工具或系统形式展现，提供软件著作权证书或采购合同",
+          "source": "T04 R004 C3",
+          "kind": "manual",
+          "conditional": false
+        }
+      ],
+      "4": [
+        {
+          "id": "application.legal",
+          "category": "申请资格",
+          "requirement": "具备独立法人资格，或属于法人下属独立开展数据管理的分支机构",
+          "source": "P006",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.risk",
+          "category": "申请资格",
+          "requirement": "经营状况良好，无重大经营风险",
+          "source": "P007",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.credit",
+          "category": "申请资格",
+          "requirement": "近三年无违法违规、失信记录及重大安全责任事故；不足三年按实际成立年限追溯",
+          "source": "P008",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.years",
+          "category": "申请基本要求",
+          "requirement": "成立时间≥4年",
+          "source": "T01 R002",
+          "kind": "minimum",
+          "minimum": "4",
+          "unit": "年",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.revenue",
+          "category": "申请基本要求",
+          "requirement": "上年度营业收入≥40000万元",
+          "source": "T01 R003",
+          "kind": "minimum",
+          "minimum": "40000",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.employees",
+          "category": "申请基本要求",
+          "requirement": "在职员工数≥1000人",
+          "source": "T01 R004",
+          "kind": "minimum",
+          "minimum": "1000",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "basic.data_staff",
+          "category": "申请基本要求",
+          "requirement": "数据管理专职人员数≥15人",
+          "source": "T01 R005",
+          "kind": "minimum",
+          "minimum": "15",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "application.staff_definition",
+          "category": "申请资格",
+          "requirement": "核验计入的数据管理人员与申请单位的正式劳动合同及岗位职责；职责应明确覆盖数据管理相关工作",
+          "source": "P010",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.operation_months",
+          "category": "申请基本要求",
+          "requirement": "依据国标建立的数据管理能力有效运行时间≥6个月",
+          "source": "P011",
+          "kind": "minimum",
+          "minimum": "6",
+          "unit": "个月",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "application.branch_authorisation",
+          "category": "申请资格",
+          "requirement": "非独立法人申请时，取得上级独立法人单位授权，并提供满足申请条件的证明；独立法人可说明不适用",
+          "source": "P014",
+          "kind": "manual",
+          "conditional": true
+        },
+        {
+          "id": "application.evidence_scope",
+          "category": "证据范围",
+          "requirement": "以申请单位自身材料为主；授权下属公司开展数据管理的须有授权证明；初评以近三年证据为主，再评以取得等级证书后证据为主",
+          "source": "P015",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.documents",
+          "category": "申请材料",
+          "requirement": "按对应角色和等级核验附件申请材料：近三年第三方财务审计报告（总利润不为负）、信用查询当月、连续三个月社保、岗位及清单、自评等适用材料、签章与时效；有则提供的加分材料不作为强制申请条件",
+          "source": "T08",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.volume",
+          "category": "申请基本要求",
+          "requirement": "数据量≥1PB",
+          "source": "T01 R006",
+          "kind": "minimum",
+          "minimum": "1",
+          "unit": "PB",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.1",
+          "category": "等级准入条件",
+          "requirement": "制定并发布组织级数据战略，符合组织业务战略、经营管理和外部监管需求",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.2",
+          "category": "等级准入条件",
+          "requirement": "建立全面的数据管理制度体系，规范各部门的数据管理活动",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.3",
+          "category": "等级准入条件",
+          "requirement": "建立组织级数据管理部门，统筹数据管理与应用",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.4",
+          "category": "等级准入条件",
+          "requirement": "建立组织级数据应用团队，支撑日常决策和业务开展",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.5",
+          "category": "等级准入条件",
+          "requirement": "在组织层面开展数据资产、数据标准、数据质量和数据安全等管理活动",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.6",
+          "category": "等级准入条件",
+          "requirement": "建立组织级数据目录，支撑数据架构、数据资产等管理活动",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.7",
+          "category": "等级准入条件",
+          "requirement": "建立组织级数据应用流通管理机制，探索数据流通应用",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.8",
+          "category": "等级准入条件",
+          "requirement": "培育数据文化，提升全员数据素养",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.2",
+          "category": "等级准入条件",
+          "requirement": "在组织层面建立量化评估体系，持续优化数据管理过程",
+          "source": "T04 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.3",
+          "category": "等级准入条件",
+          "requirement": "引入人工智能等先进技术，全面提升数据管理工作效率",
+          "source": "T04 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.4",
+          "category": "等级准入条件",
+          "requirement": "培育数据服务与数据产品，量化评估数据应用流通过程中的成本、价值和风险，推动安全可信的数据流通应用",
+          "source": "T04 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.5",
+          "category": "等级准入条件",
+          "requirement": "参与数据相关国家标准，主导行业标准的制定",
+          "source": "T04 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.requirement.2",
+          "category": "等级准入要求",
+          "requirement": "数据管理过程量化指标体系至少覆盖数据架构、数据资产、数据标准、数据质量、数据安全、数据生存周期、数据应用流通中的5个能力域，并依托软件工具或系统实现，提供软件著作权证书或采购合同，相应能力域必答条款达到要求",
+          "source": "T04 R005 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.requirement.3",
+          "category": "等级准入要求",
+          "requirement": "使用人工智能技术支撑数据管理活动，至少覆盖数据架构、数据资产、数据标准、数据质量、数据安全、数据生存周期、数据应用流通中的5个能力域，提供相关软件著作权证书或采购合同，相应能力域必答条款达到要求",
+          "source": "T04 R005 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.requirement.4",
+          "category": "等级准入要求",
+          "requirement": "至少参与1项数据相关国家标准或主导1项数据相关行业标准，提供标准文本或参编证明",
+          "source": "T04 R005 C3",
+          "kind": "manual",
+          "conditional": false
+        }
+      ],
+      "5": [
+        {
+          "id": "application.legal",
+          "category": "申请资格",
+          "requirement": "具备独立法人资格，或属于法人下属独立开展数据管理的分支机构",
+          "source": "P006",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.risk",
+          "category": "申请资格",
+          "requirement": "经营状况良好，无重大经营风险",
+          "source": "P007",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.credit",
+          "category": "申请资格",
+          "requirement": "近三年无违法违规、失信记录及重大安全责任事故；不足三年按实际成立年限追溯",
+          "source": "P008",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.years",
+          "category": "申请基本要求",
+          "requirement": "成立时间≥5年",
+          "source": "T01 R002",
+          "kind": "minimum",
+          "minimum": "5",
+          "unit": "年",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.revenue",
+          "category": "申请基本要求",
+          "requirement": "上年度营业收入≥200000万元",
+          "source": "T01 R003",
+          "kind": "minimum",
+          "minimum": "200000",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.employees",
+          "category": "申请基本要求",
+          "requirement": "在职员工数≥5000人",
+          "source": "T01 R004",
+          "kind": "minimum",
+          "minimum": "5000",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "basic.data_staff",
+          "category": "申请基本要求",
+          "requirement": "数据管理专职人员数≥30人",
+          "source": "T01 R005",
+          "kind": "minimum",
+          "minimum": "30",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "application.staff_definition",
+          "category": "申请资格",
+          "requirement": "核验计入的数据管理人员与申请单位的正式劳动合同及岗位职责；职责应明确覆盖数据管理相关工作",
+          "source": "P010",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.operation_months",
+          "category": "申请基本要求",
+          "requirement": "依据国标建立的数据管理能力有效运行时间≥6个月",
+          "source": "P011",
+          "kind": "minimum",
+          "minimum": "6",
+          "unit": "个月",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "application.branch_authorisation",
+          "category": "申请资格",
+          "requirement": "非独立法人申请时，取得上级独立法人单位授权，并提供满足申请条件的证明；独立法人可说明不适用",
+          "source": "P014",
+          "kind": "manual",
+          "conditional": true
+        },
+        {
+          "id": "application.evidence_scope",
+          "category": "证据范围",
+          "requirement": "以申请单位自身材料为主；授权下属公司开展数据管理的须有授权证明；初评以近三年证据为主，再评以取得等级证书后证据为主",
+          "source": "P015",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.documents",
+          "category": "申请材料",
+          "requirement": "按对应角色和等级核验附件申请材料：近三年第三方财务审计报告（总利润不为负）、信用查询当月、连续三个月社保、岗位及清单、自评等适用材料、签章与时效；有则提供的加分材料不作为强制申请条件",
+          "source": "T08",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.volume",
+          "category": "申请基本要求",
+          "requirement": "数据量≥5PB",
+          "source": "T01 R006",
+          "kind": "minimum",
+          "minimum": "5",
+          "unit": "PB",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.1",
+          "category": "等级准入条件",
+          "requirement": "制定并发布组织级数据战略，符合组织业务战略、经营管理和外部监管需求",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.2",
+          "category": "等级准入条件",
+          "requirement": "建立全面的数据管理制度体系，规范各部门的数据管理活动",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.3",
+          "category": "等级准入条件",
+          "requirement": "建立组织级数据管理部门，统筹数据管理与应用",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.4",
+          "category": "等级准入条件",
+          "requirement": "建立组织级数据应用团队，支撑日常决策和业务开展",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.5",
+          "category": "等级准入条件",
+          "requirement": "在组织层面开展数据资产、数据标准、数据质量和数据安全等管理活动",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.6",
+          "category": "等级准入条件",
+          "requirement": "建立组织级数据目录，支撑数据架构、数据资产等管理活动",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.7",
+          "category": "等级准入条件",
+          "requirement": "建立组织级数据应用流通管理机制，探索数据流通应用",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.8",
+          "category": "等级准入条件",
+          "requirement": "培育数据文化，提升全员数据素养",
+          "source": "T04 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.2",
+          "category": "等级准入条件",
+          "requirement": "在组织层面建立量化评估体系，持续优化数据管理过程",
+          "source": "T04 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.3",
+          "category": "等级准入条件",
+          "requirement": "引入人工智能等先进技术，全面提升数据管理工作效率",
+          "source": "T04 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.4",
+          "category": "等级准入条件",
+          "requirement": "培育数据服务与数据产品，量化评估数据应用流通过程中的成本、价值和风险，推动安全可信的数据流通应用",
+          "source": "T04 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.5",
+          "category": "等级准入条件",
+          "requirement": "参与数据相关国家标准，主导行业标准的制定",
+          "source": "T04 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l5.condition.2",
+          "category": "等级准入条件",
+          "requirement": "构建新型组织形态，适应数据应用流通需要，实现数据和业务的全面融合",
+          "source": "T04 R006 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l5.condition.3",
+          "category": "等级准入条件",
+          "requirement": "构建数据产业生态，实现组织和产业链上下游数据的深度融合",
+          "source": "T04 R006 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l5.condition.4",
+          "category": "等级准入条件",
+          "requirement": "参与数据相关国际标准，主导国家标准的制定",
+          "source": "T04 R006 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l5.requirement.2",
+          "category": "等级准入要求",
+          "requirement": "主营业务在同行业具有领先地位",
+          "source": "T04 R006 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l5.requirement.3",
+          "category": "等级准入要求",
+          "requirement": "组织形态需体现突破传统部门壁垒，建立以数据驱动为核心、实现数据管理与业务全面融合的组织架构、运行机制和典型场景",
+          "source": "T04 R006 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l5.requirement.4",
+          "category": "等级准入要求",
+          "requirement": "产业生态需体现与产业链上下游及相关方形成共创生态体系",
+          "source": "T04 R006 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l5.requirement.5",
+          "category": "等级准入要求",
+          "requirement": "数据管理过程量化指标体系覆盖所有能力域，并依托软件工具或系统实现，提供软件著作权证书或采购合同",
+          "source": "T04 R006 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l5.requirement.6",
+          "category": "等级准入要求",
+          "requirement": "使用人工智能技术支撑数据管理活动，覆盖所有能力域，提供相关软件著作权证书或采购合同",
+          "source": "T04 R006 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l5.requirement.7",
+          "category": "等级准入要求",
+          "requirement": "至少参与1项数据相关国际标准或主导1项数据相关国家标准，提供标准文本或参编证明；国际标准指由ISO、IEC、ITU三大组织制定的国际标准，参与国际标准认定标准为申请单位对国际标准提案有实质性贡献并提供证明材料",
+          "source": "T04 R006 C3",
+          "kind": "manual",
+          "conditional": false
+        }
+      ]
+    },
+    "provider": {
+      "1": [
+        {
+          "id": "application.legal",
+          "category": "申请资格",
+          "requirement": "具备独立法人资格，或属于法人下属独立开展数据管理服务的分支机构",
+          "source": "P037",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.risk",
+          "category": "申请资格",
+          "requirement": "经营状况良好，无重大经营风险",
+          "source": "P038",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.credit",
+          "category": "申请资格",
+          "requirement": "近三年无违法违规、失信记录及重大安全责任事故；不足三年按实际成立年限追溯",
+          "source": "P039",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.years",
+          "category": "申请基本要求",
+          "requirement": "成立时间≥1年",
+          "source": "T05 R002",
+          "kind": "minimum",
+          "minimum": "1",
+          "unit": "年",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.revenue",
+          "category": "申请基本要求",
+          "requirement": "上年度营业收入≥100万元",
+          "source": "T05 R003",
+          "kind": "minimum",
+          "minimum": "100",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.employees",
+          "category": "申请基本要求",
+          "requirement": "在职员工数≥20人",
+          "source": "T05 R004",
+          "kind": "minimum",
+          "minimum": "20",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "basic.data_staff",
+          "category": "申请基本要求",
+          "requirement": "数据管理专职人员数≥1人",
+          "source": "T05 R005",
+          "kind": "minimum",
+          "minimum": "1",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "application.staff_definition",
+          "category": "申请资格",
+          "requirement": "核验计入的数据管理人员与申请单位的正式劳动合同及岗位职责；职责应明确覆盖数据管理相关工作",
+          "source": "P041",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.operation_months",
+          "category": "申请基本要求",
+          "requirement": "依据国标建立的数据管理能力有效运行时间（辅助甲方）≥6个月",
+          "source": "P043",
+          "kind": "minimum",
+          "minimum": "6",
+          "unit": "个月",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "application.branch_authorisation",
+          "category": "申请资格",
+          "requirement": "非独立法人申请时，取得上级独立法人单位授权，并提供满足申请条件的证明；独立法人可说明不适用",
+          "source": "P046",
+          "kind": "manual",
+          "conditional": true
+        },
+        {
+          "id": "application.evidence_scope",
+          "category": "证据范围",
+          "requirement": "重点域以客户项目资料为主，辅助域可选项目或本单位材料；项目资料覆盖所有重点域，包括合同关键页、发票及交付物；核对初评近三年为主或再评证书取得后范围",
+          "source": "P048—P050",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.documents",
+          "category": "申请材料",
+          "requirement": "按对应角色和等级核验附件申请材料：近三年第三方财务审计报告（总利润不为负）、信用查询当月、连续三个月社保、岗位及清单、自评等适用材料、签章与时效；有则提供的加分材料不作为强制申请条件；乙方序号11数据管理制度清单仅适用于4~5级，三级准入制度证据仍按T06第4行核验",
+          "source": "T09",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.contracts",
+          "category": "申请基本要求",
+          "requirement": "数据服务合同数≥2份",
+          "source": "T05 R006",
+          "kind": "minimum",
+          "minimum": "2",
+          "unit": "份",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "basic.contract_total",
+          "category": "申请基本要求",
+          "requirement": "合同总金额≥100万元",
+          "source": "T05 R007",
+          "kind": "minimum",
+          "minimum": "100",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.contract_single",
+          "category": "申请基本要求",
+          "requirement": "计入合同中的最低单项金额≥30万元",
+          "source": "T05 R007",
+          "kind": "minimum",
+          "minimum": "30",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "application.contract_scope",
+          "category": "申请资格",
+          "requirement": "计入合同应以申请单位对外数据治理服务为主；咨询规划、产品工具、落地实施等服务用于解决客户数据管理问题",
+          "source": "P042",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l1.condition.1",
+          "category": "等级准入条件",
+          "requirement": "提供项目实施材料",
+          "source": "T06 R002 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l1.requirement.2",
+          "category": "等级准入要求",
+          "requirement": "提供至少1项数据管理产品或系统的软件著作权证书",
+          "source": "T06 R002 C3",
+          "kind": "manual",
+          "conditional": false
+        }
+      ],
+      "2": [
+        {
+          "id": "application.legal",
+          "category": "申请资格",
+          "requirement": "具备独立法人资格，或属于法人下属独立开展数据管理服务的分支机构",
+          "source": "P037",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.risk",
+          "category": "申请资格",
+          "requirement": "经营状况良好，无重大经营风险",
+          "source": "P038",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.credit",
+          "category": "申请资格",
+          "requirement": "近三年无违法违规、失信记录及重大安全责任事故；不足三年按实际成立年限追溯",
+          "source": "P039",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.years",
+          "category": "申请基本要求",
+          "requirement": "成立时间≥1年",
+          "source": "T05 R002",
+          "kind": "minimum",
+          "minimum": "1",
+          "unit": "年",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.revenue",
+          "category": "申请基本要求",
+          "requirement": "上年度营业收入≥500万元",
+          "source": "T05 R003",
+          "kind": "minimum",
+          "minimum": "500",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.employees",
+          "category": "申请基本要求",
+          "requirement": "在职员工数≥50人",
+          "source": "T05 R004",
+          "kind": "minimum",
+          "minimum": "50",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "basic.data_staff",
+          "category": "申请基本要求",
+          "requirement": "数据管理专职人员数≥2人",
+          "source": "T05 R005",
+          "kind": "minimum",
+          "minimum": "2",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "application.staff_definition",
+          "category": "申请资格",
+          "requirement": "核验计入的数据管理人员与申请单位的正式劳动合同及岗位职责；职责应明确覆盖数据管理相关工作",
+          "source": "P041",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.operation_months",
+          "category": "申请基本要求",
+          "requirement": "依据国标建立的数据管理能力有效运行时间（辅助甲方）≥6个月",
+          "source": "P043",
+          "kind": "minimum",
+          "minimum": "6",
+          "unit": "个月",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "application.branch_authorisation",
+          "category": "申请资格",
+          "requirement": "非独立法人申请时，取得上级独立法人单位授权，并提供满足申请条件的证明；独立法人可说明不适用",
+          "source": "P046",
+          "kind": "manual",
+          "conditional": true
+        },
+        {
+          "id": "application.evidence_scope",
+          "category": "证据范围",
+          "requirement": "重点域以客户项目资料为主，辅助域可选项目或本单位材料；项目资料覆盖所有重点域，包括合同关键页、发票及交付物；核对初评近三年为主或再评证书取得后范围",
+          "source": "P048—P050",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.documents",
+          "category": "申请材料",
+          "requirement": "按对应角色和等级核验附件申请材料：近三年第三方财务审计报告（总利润不为负）、信用查询当月、连续三个月社保、岗位及清单、自评等适用材料、签章与时效；有则提供的加分材料不作为强制申请条件；乙方序号11数据管理制度清单仅适用于4~5级，三级准入制度证据仍按T06第4行核验",
+          "source": "T09",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.contracts",
+          "category": "申请基本要求",
+          "requirement": "数据服务合同数≥3份",
+          "source": "T05 R006",
+          "kind": "minimum",
+          "minimum": "3",
+          "unit": "份",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "basic.contract_total",
+          "category": "申请基本要求",
+          "requirement": "合同总金额≥150万元",
+          "source": "T05 R007",
+          "kind": "minimum",
+          "minimum": "150",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.contract_single",
+          "category": "申请基本要求",
+          "requirement": "计入合同中的最低单项金额≥50万元",
+          "source": "T05 R007",
+          "kind": "minimum",
+          "minimum": "50",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "application.contract_scope",
+          "category": "申请资格",
+          "requirement": "计入合同应以申请单位对外数据治理服务为主；咨询规划、产品工具、落地实施等服务用于解决客户数据管理问题",
+          "source": "P042",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l2.condition.1",
+          "category": "等级准入条件",
+          "requirement": "提供项目实施材料",
+          "source": "T06 R003 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l2.requirement.2",
+          "category": "等级准入要求",
+          "requirement": "提供至少2项数据管理产品或系统的软件著作权证书",
+          "source": "T06 R003 C3",
+          "kind": "manual",
+          "conditional": false
+        }
+      ],
+      "3": [
+        {
+          "id": "application.legal",
+          "category": "申请资格",
+          "requirement": "具备独立法人资格，或属于法人下属独立开展数据管理服务的分支机构",
+          "source": "P037",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.risk",
+          "category": "申请资格",
+          "requirement": "经营状况良好，无重大经营风险",
+          "source": "P038",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.credit",
+          "category": "申请资格",
+          "requirement": "近三年无违法违规、失信记录及重大安全责任事故；不足三年按实际成立年限追溯",
+          "source": "P039",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.years",
+          "category": "申请基本要求",
+          "requirement": "成立时间≥2年",
+          "source": "T05 R002",
+          "kind": "minimum",
+          "minimum": "2",
+          "unit": "年",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.revenue",
+          "category": "申请基本要求",
+          "requirement": "上年度营业收入≥1000万元",
+          "source": "T05 R003",
+          "kind": "minimum",
+          "minimum": "1000",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.employees",
+          "category": "申请基本要求",
+          "requirement": "在职员工数≥100人",
+          "source": "T05 R004",
+          "kind": "minimum",
+          "minimum": "100",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "basic.data_staff",
+          "category": "申请基本要求",
+          "requirement": "数据管理专职人员数≥5人",
+          "source": "T05 R005",
+          "kind": "minimum",
+          "minimum": "5",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "application.staff_definition",
+          "category": "申请资格",
+          "requirement": "核验计入的数据管理人员与申请单位的正式劳动合同及岗位职责；职责应明确覆盖数据管理相关工作",
+          "source": "P041",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.operation_months",
+          "category": "申请基本要求",
+          "requirement": "依据国标建立的数据管理能力有效运行时间（辅助甲方）≥6个月",
+          "source": "P043",
+          "kind": "minimum",
+          "minimum": "6",
+          "unit": "个月",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "application.branch_authorisation",
+          "category": "申请资格",
+          "requirement": "非独立法人申请时，取得上级独立法人单位授权，并提供满足申请条件的证明；独立法人可说明不适用",
+          "source": "P046",
+          "kind": "manual",
+          "conditional": true
+        },
+        {
+          "id": "application.evidence_scope",
+          "category": "证据范围",
+          "requirement": "重点域以客户项目资料为主，辅助域可选项目或本单位材料；项目资料覆盖所有重点域，包括合同关键页、发票及交付物；核对初评近三年为主或再评证书取得后范围",
+          "source": "P048—P050",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.documents",
+          "category": "申请材料",
+          "requirement": "按对应角色和等级核验附件申请材料：近三年第三方财务审计报告（总利润不为负）、信用查询当月、连续三个月社保、岗位及清单、自评等适用材料、签章与时效；有则提供的加分材料不作为强制申请条件；乙方序号11数据管理制度清单仅适用于4~5级，三级准入制度证据仍按T06第4行核验",
+          "source": "T09",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.contracts",
+          "category": "申请基本要求",
+          "requirement": "数据服务合同数≥5份",
+          "source": "T05 R006",
+          "kind": "minimum",
+          "minimum": "5",
+          "unit": "份",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "basic.contract_total",
+          "category": "申请基本要求",
+          "requirement": "合同总金额≥500万元",
+          "source": "T05 R007",
+          "kind": "minimum",
+          "minimum": "500",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.contract_single",
+          "category": "申请基本要求",
+          "requirement": "计入合同中的最低单项金额≥60万元",
+          "source": "T05 R007",
+          "kind": "minimum",
+          "minimum": "60",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "application.contract_scope",
+          "category": "申请资格",
+          "requirement": "计入合同应以申请单位对外数据治理服务为主；咨询规划、产品工具、落地实施等服务用于解决客户数据管理问题",
+          "source": "P042",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.1",
+          "category": "等级准入条件",
+          "requirement": "帮助甲方开展数据管理活动",
+          "source": "T06 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.condition.2",
+          "category": "等级准入条件",
+          "requirement": "拥有自主知识产权的数据管理工具",
+          "source": "T06 R004 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.requirement.2",
+          "category": "等级准入要求",
+          "requirement": "数据标准、数据质量、数据安全、数据应用流通管理活动具有软件工具或系统支撑，提供软件著作权证书或采购合同",
+          "source": "T06 R004 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l3.requirement.3",
+          "category": "等级准入要求",
+          "requirement": "数据管理制度覆盖所有能力域，数据政策文件正式发布，提供制度原文、正式发布及制度运行证据。除制度外的企业标准、技术规范亦需提供原文、发布及运行证据。",
+          "source": "T06 R004 C3",
+          "kind": "manual",
+          "conditional": false
+        }
+      ],
+      "4": [
+        {
+          "id": "application.legal",
+          "category": "申请资格",
+          "requirement": "具备独立法人资格，或属于法人下属独立开展数据管理服务的分支机构",
+          "source": "P037",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.risk",
+          "category": "申请资格",
+          "requirement": "经营状况良好，无重大经营风险",
+          "source": "P038",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.credit",
+          "category": "申请资格",
+          "requirement": "近三年无违法违规、失信记录及重大安全责任事故；不足三年按实际成立年限追溯",
+          "source": "P039",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.years",
+          "category": "申请基本要求",
+          "requirement": "成立时间≥3年",
+          "source": "T05 R002",
+          "kind": "minimum",
+          "minimum": "3",
+          "unit": "年",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.revenue",
+          "category": "申请基本要求",
+          "requirement": "上年度营业收入≥10000万元",
+          "source": "T05 R003",
+          "kind": "minimum",
+          "minimum": "10000",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.employees",
+          "category": "申请基本要求",
+          "requirement": "在职员工数≥1000人",
+          "source": "T05 R004",
+          "kind": "minimum",
+          "minimum": "1000",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "basic.data_staff",
+          "category": "申请基本要求",
+          "requirement": "数据管理专职人员数≥25人",
+          "source": "T05 R005",
+          "kind": "minimum",
+          "minimum": "25",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "application.staff_definition",
+          "category": "申请资格",
+          "requirement": "核验计入的数据管理人员与申请单位的正式劳动合同及岗位职责；职责应明确覆盖数据管理相关工作",
+          "source": "P041",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.operation_months",
+          "category": "申请基本要求",
+          "requirement": "依据国标建立的数据管理能力有效运行时间（辅助甲方）≥6个月",
+          "source": "P043",
+          "kind": "minimum",
+          "minimum": "6",
+          "unit": "个月",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "application.branch_authorisation",
+          "category": "申请资格",
+          "requirement": "非独立法人申请时，取得上级独立法人单位授权，并提供满足申请条件的证明；独立法人可说明不适用",
+          "source": "P046",
+          "kind": "manual",
+          "conditional": true
+        },
+        {
+          "id": "application.evidence_scope",
+          "category": "证据范围",
+          "requirement": "重点域以客户项目资料为主，辅助域可选项目或本单位材料；项目资料覆盖所有重点域，包括合同关键页、发票及交付物；核对初评近三年为主或再评证书取得后范围",
+          "source": "P048—P050",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.documents",
+          "category": "申请材料",
+          "requirement": "按对应角色和等级核验附件申请材料：近三年第三方财务审计报告（总利润不为负）、信用查询当月、连续三个月社保、岗位及清单、自评等适用材料、签章与时效；有则提供的加分材料不作为强制申请条件；乙方序号11数据管理制度清单仅适用于4~5级，三级准入制度证据仍按T06第4行核验",
+          "source": "T09",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.contracts",
+          "category": "申请基本要求",
+          "requirement": "数据服务合同数≥10份",
+          "source": "T05 R006",
+          "kind": "minimum",
+          "minimum": "10",
+          "unit": "份",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "basic.contract_total",
+          "category": "申请基本要求",
+          "requirement": "合同总金额≥1500万元",
+          "source": "T05 R007",
+          "kind": "minimum",
+          "minimum": "1500",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.contract_single",
+          "category": "申请基本要求",
+          "requirement": "计入合同中的最低单项金额≥70万元",
+          "source": "T05 R007",
+          "kind": "minimum",
+          "minimum": "70",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "application.contract_scope",
+          "category": "申请资格",
+          "requirement": "计入合同应以申请单位对外数据治理服务为主；咨询规划、产品工具、落地实施等服务用于解决客户数据管理问题",
+          "source": "P042",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.1",
+          "category": "等级准入条件",
+          "requirement": "申请单位自身建立组织级数据管理部门，统筹数据管理与应用",
+          "source": "T06 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.2",
+          "category": "等级准入条件",
+          "requirement": "申请单位自身建立数据管理制度体系",
+          "source": "T06 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.3",
+          "category": "等级准入条件",
+          "requirement": "帮助甲方建立量化评估体系",
+          "source": "T06 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.4",
+          "category": "等级准入条件",
+          "requirement": "帮助甲方使用人工智能技术开展数据管理",
+          "source": "T06 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.5",
+          "category": "等级准入条件",
+          "requirement": "拥有自主知识产权的数据管理工具，具备量化管理功能",
+          "source": "T06 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.6",
+          "category": "等级准入条件",
+          "requirement": "参与数据相关国家标准，主导行业标准的制定",
+          "source": "T06 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.requirement.2",
+          "category": "等级准入要求",
+          "requirement": "数据管理部门由申请单位实体部门承担，且部门职能明确包含数据管理工作职责",
+          "source": "T06 R005 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.requirement.3",
+          "category": "等级准入要求",
+          "requirement": "数据管理产品或系统具备量化管理功能，至少覆盖5个能力域，提供数据服务合同及软件著作权证书，相应能力域必答条款达到要求",
+          "source": "T06 R005 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.requirement.4",
+          "category": "等级准入要求",
+          "requirement": "数据管理产品或系统支持人工智能技术，至少覆盖5个能力域，提供数据服务合同及软件著作权证书，相应能力域必答条款达到要求",
+          "source": "T06 R005 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.requirement.5",
+          "category": "等级准入要求",
+          "requirement": "至少参与1项数据相关国家标准或主导1项数据相关行业标准",
+          "source": "T06 R005 C3",
+          "kind": "manual",
+          "conditional": false
+        }
+      ],
+      "5": [
+        {
+          "id": "application.legal",
+          "category": "申请资格",
+          "requirement": "具备独立法人资格，或属于法人下属独立开展数据管理服务的分支机构",
+          "source": "P037",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.risk",
+          "category": "申请资格",
+          "requirement": "经营状况良好，无重大经营风险",
+          "source": "P038",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.credit",
+          "category": "申请资格",
+          "requirement": "近三年无违法违规、失信记录及重大安全责任事故；不足三年按实际成立年限追溯",
+          "source": "P039",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.years",
+          "category": "申请基本要求",
+          "requirement": "成立时间≥5年",
+          "source": "T05 R002",
+          "kind": "minimum",
+          "minimum": "5",
+          "unit": "年",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.revenue",
+          "category": "申请基本要求",
+          "requirement": "上年度营业收入≥50000万元",
+          "source": "T05 R003",
+          "kind": "minimum",
+          "minimum": "50000",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.employees",
+          "category": "申请基本要求",
+          "requirement": "在职员工数≥5000人",
+          "source": "T05 R004",
+          "kind": "minimum",
+          "minimum": "5000",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "basic.data_staff",
+          "category": "申请基本要求",
+          "requirement": "数据管理专职人员数≥50人",
+          "source": "T05 R005",
+          "kind": "minimum",
+          "minimum": "50",
+          "unit": "人",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "application.staff_definition",
+          "category": "申请资格",
+          "requirement": "核验计入的数据管理人员与申请单位的正式劳动合同及岗位职责；职责应明确覆盖数据管理相关工作",
+          "source": "P041",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.operation_months",
+          "category": "申请基本要求",
+          "requirement": "依据国标建立的数据管理能力有效运行时间（辅助甲方）≥6个月",
+          "source": "P043",
+          "kind": "minimum",
+          "minimum": "6",
+          "unit": "个月",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "application.branch_authorisation",
+          "category": "申请资格",
+          "requirement": "非独立法人申请时，取得上级独立法人单位授权，并提供满足申请条件的证明；独立法人可说明不适用",
+          "source": "P046",
+          "kind": "manual",
+          "conditional": true
+        },
+        {
+          "id": "application.evidence_scope",
+          "category": "证据范围",
+          "requirement": "重点域以客户项目资料为主，辅助域可选项目或本单位材料；项目资料覆盖所有重点域，包括合同关键页、发票及交付物；核对初评近三年为主或再评证书取得后范围",
+          "source": "P048—P050",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "application.documents",
+          "category": "申请材料",
+          "requirement": "按对应角色和等级核验附件申请材料：近三年第三方财务审计报告（总利润不为负）、信用查询当月、连续三个月社保、岗位及清单、自评等适用材料、签章与时效；有则提供的加分材料不作为强制申请条件；乙方序号11数据管理制度清单仅适用于4~5级，三级准入制度证据仍按T06第4行核验",
+          "source": "T09",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "basic.contracts",
+          "category": "申请基本要求",
+          "requirement": "数据服务合同数≥20份",
+          "source": "T05 R006",
+          "kind": "minimum",
+          "minimum": "20",
+          "unit": "份",
+          "integer": true,
+          "conditional": false
+        },
+        {
+          "id": "basic.contract_total",
+          "category": "申请基本要求",
+          "requirement": "合同总金额≥3000万元",
+          "source": "T05 R007",
+          "kind": "minimum",
+          "minimum": "3000",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "basic.contract_single",
+          "category": "申请基本要求",
+          "requirement": "计入合同中的最低单项金额≥100万元",
+          "source": "T05 R007",
+          "kind": "minimum",
+          "minimum": "100",
+          "unit": "万元",
+          "integer": false,
+          "conditional": false
+        },
+        {
+          "id": "application.contract_scope",
+          "category": "申请资格",
+          "requirement": "计入合同应以申请单位对外数据治理服务为主；咨询规划、产品工具、落地实施等服务用于解决客户数据管理问题",
+          "source": "P042",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.1",
+          "category": "等级准入条件",
+          "requirement": "申请单位自身建立组织级数据管理部门，统筹数据管理与应用",
+          "source": "T06 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.2",
+          "category": "等级准入条件",
+          "requirement": "申请单位自身建立数据管理制度体系",
+          "source": "T06 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.3",
+          "category": "等级准入条件",
+          "requirement": "帮助甲方建立量化评估体系",
+          "source": "T06 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.4",
+          "category": "等级准入条件",
+          "requirement": "帮助甲方使用人工智能技术开展数据管理",
+          "source": "T06 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.5",
+          "category": "等级准入条件",
+          "requirement": "拥有自主知识产权的数据管理工具，具备量化管理功能",
+          "source": "T06 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l4.condition.6",
+          "category": "等级准入条件",
+          "requirement": "参与数据相关国家标准，主导行业标准的制定",
+          "source": "T06 R005 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l5.condition.2",
+          "category": "等级准入条件",
+          "requirement": "参与甲方数据生态构建，推动甲方产业链上下游数据深度融合",
+          "source": "T06 R006 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l5.condition.3",
+          "category": "等级准入条件",
+          "requirement": "参与数据相关国际标准，主导国家标准的制定",
+          "source": "T06 R006 C2",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l5.requirement.2",
+          "category": "等级准入要求",
+          "requirement": "主营业务在同行业具有领先地位",
+          "source": "T06 R006 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l5.requirement.3",
+          "category": "等级准入要求",
+          "requirement": "纳入甲方数据服务产业链，参与数据生态构建",
+          "source": "T06 R006 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l5.requirement.4",
+          "category": "等级准入要求",
+          "requirement": "数据管理产品或系统具备量化管理功能，覆盖所有能力域，提供数据服务合同及软件著作权证书",
+          "source": "T06 R006 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l5.requirement.5",
+          "category": "等级准入要求",
+          "requirement": "数据管理产品或系统支持人工智能技术，覆盖所有能力域，提供数据服务合同及软件著作权证书",
+          "source": "T06 R006 C3",
+          "kind": "manual",
+          "conditional": false
+        },
+        {
+          "id": "admission.l5.requirement.6",
+          "category": "等级准入要求",
+          "requirement": "至少参与1项数据相关国际标准或主导1项数据相关国家标准；国际标准指由ISO、IEC、ITU三大组织制定的国际标准，参与国际标准认定标准为申请单位对国际标准提案有实质性贡献并提供证明材料",
+          "source": "T06 R006 C3",
+          "kind": "manual",
+          "conditional": false
+        }
+      ]
+    }
+  },
+  "notes": [
+    "准入条件的继承只按原文明确的满足低等级准入条件展开；不把未明确的低等级准入要求一律增列。",
+    "必答条款由02结构化清单自动核查，不接受手工勾选替代。",
+    "本文件列审核要求及工具录入字段，不改变未修复的F08评分算法或F11乙方计分。"
+  ],
+  "application_material_conditions": {
+    "provider_policy_list": {
+      "sequence": 11,
+      "name": "数据管理制度清单",
+      "applicable_levels": [
+        4,
+        5
+      ],
+      "source": "T09 R012",
+      "note": "申请清单适用范围，不免除T06 R004乙方三级准入制度证据"
+    }
+  }
+}
